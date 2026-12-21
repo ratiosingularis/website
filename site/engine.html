@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verification Engine — Ratio Singularis</title>
+  <meta name="description" content="Distributed Lean 4 kernel verification architecture, axiom gating, and model-agnostic proof orchestration.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="canonical" href="https://ratiosingularis.com/engine.html">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-mark.svg" alt="Ratio Singularis mark">
+        <span class="brand-text">
+          <span class="brand-name">Ratio Singularis</span>
+          <span class="brand-sub">Independent Frontier Research</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="proofs.html">Proof Index</a>
+        <a class="active" href="engine.html">Engine</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow">Systems Architecture &middot; Lean 4</p>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:22ch;">Untrusted generation. Trusted kernel verification.</h1>
+        <p class="lead">
+          Frontier language models are creative, fast, and fallible. Ratio Singularis separates proof search
+          from proof acceptance: every candidate is compiled and audited in isolated Lean 4 worker slots
+          before it can enter a submission queue or public archive.
+        </p>
+
+        <div class="pipeline">
+          <div class="stage">
+            <div class="stage-num">01 / TRIAGE</div>
+            <h3>Statement Audit</h3>
+            <p>Inspect formal problem targets, prerequisites, and existing decomposition trees before spending solver compute.</p>
+          </div>
+          <div class="stage">
+            <div class="stage-num">02 / DRAFT</div>
+            <h3>Model-Agnostic Search</h3>
+            <p>Route problems across frontier reasoning models and batch APIs using difficulty, polarity, and premise retrieval.</p>
+          </div>
+          <div class="stage">
+            <div class="stage-num">03 / REPAIR</div>
+            <h3>Compiler-Guided Loop</h3>
+            <p>Feed exact Lean error diagnostics back into targeted repair passes, eliminating tactic errors and missing imports.</p>
+          </div>
+          <div class="stage">
+            <div class="stage-num">04 / GATE</div>
+            <h3>Kernel &amp; Axiom Check</h3>
+            <p>Dispatch to remote worker slots for exact type checking, standard-axiom allowlist enforcement, and verdict logging.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Example Verification Receipt</h2>
+          <span class="section-kicker">Actual remote check output</span>
+        </div>
+        <pre class="receipt"><code>$ python3 -I remote_check.py check open-math-agents/proofs/mo-101234.lean --kind proof
+REMOTE_HOST: indexer-v3 | load1=1.56 | avail_mb=25920
+VERDICT: accepted: kernel accepted; axioms within propext, Classical.choice, Quot.sound
+theorem: OMA.solution
+target:  type_of% @OMA.S_mo_101234.main
+imports: OMAStatements.S_mo_101234
+errors:  []</code></pre>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Design Guarantees</h2>
+          <span class="section-kicker">Engineering principles</span>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Strict Axiom Allowlist</h3>
+            <p>Automated rejection of any proof relying on <code>sorryAx</code>, non-standard axioms, or unverified decision procedures outside <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>.</p>
+          </div>
+          <div class="card">
+            <h3>Isolated Multi-Host Workers</h3>
+            <p>Stateless verification slots run across remote Linux hosts with bounded memory, bounded wall-clock timeouts, and automatic local fallback.</p>
+          </div>
+          <div class="card">
+            <h3>Cryptographic Provenance</h3>
+            <p>Large multi-wave formalizations (such as Erd&#337;s #114) record exact Git tree SHA-1 hashes, archive SHA-256 digests, and per-file checksums.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div><strong>Ratio Singularis</strong> &middot; Formal verification infrastructure for frontier AI research.</div>
+      <div class="foot-links">
+        <a href="index.html">Overview</a>
+        <a href="proofs.html">Proof Index</a>
+        <a href="mailto:research@ratiosingularis.com">research@ratiosingularis.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

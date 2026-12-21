@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ratio Singularis — Independent Frontier Intelligence &amp; Formal Verification</title>
+  <meta name="description" content="Independent research lab building distributed Lean 4 kernel verification infrastructure and machine-checked mathematical proof archives.">
+  <meta property="og:title" content="Ratio Singularis">
+  <meta property="og:description" content="Independent frontier intelligence and formal verification in Lean 4.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ratiosingularis.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="canonical" href="https://ratiosingularis.com/">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-mark.svg" alt="Ratio Singularis mark">
+        <span class="brand-text">
+          <span class="brand-name">Ratio Singularis</span>
+          <span class="brand-sub">Independent Frontier Research</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="active" href="index.html">Overview</a>
+        <a href="proofs.html">Proof Index</a>
+        <a href="engine.html">Engine</a>
+        <a href="#research">Research</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Independent Research Lab &middot; Texas &middot; Lean 4 Verification</p>
+        <h1>Singular reason at the formal frontier.</h1>
+        <p class="lead">
+          <strong>Ratio Singularis</strong> builds model-agnostic reasoning pipelines, distributed Lean 4 kernel
+          verifiers, and reproducible archives of machine-checked mathematical proofs and disproofs.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="proofs.html">Browse 3,407 Verified Entries</a>
+          <a class="btn btn-secondary" href="engine.html">Verification Architecture</a>
+          <a class="btn btn-secondary" href="https://github.com/bigdegenenergy/solves" target="_blank" rel="noopener noreferrer">Public Archive on GitHub</a>
+        </div>
+
+        <div class="metrics" aria-label="Verified archive summary">
+          <div class="metric">
+            <div class="metric-val" id="stat-total">3,407</div>
+            <div class="metric-lbl">Merged Solutions</div>
+            <div class="metric-note"><span id="stat-proofs">3,110</span> proofs &middot; <span id="stat-disproofs">297</span> disproofs</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val" id="stat-points">109,048</div>
+            <div class="metric-lbl">Credited Points</div>
+            <div class="metric-note">avg <span id="stat-avg">32.0</span> &middot; max <span id="stat-max">146</span></div>
+          </div>
+          <div class="metric">
+            <div class="metric-val" id="stat-lean">v4.33.1</div>
+            <div class="metric-lbl">Trusted Kernel</div>
+            <div class="metric-note">standard axioms only</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">3,364</div>
+            <div class="metric-lbl">Erd&#337;s #114 Files</div>
+            <div class="metric-note">committed SHA-256 tree</div>
+          </div>
+        </div>
+
+        <p class="caveat">
+          Snapshot fetched <span class="mono" id="stat-fetched">2026-12-21 00:30:04 UTC</span> from
+          <a href="https://github.com/lefttosolve2/open-math-agents" target="_blank" rel="noopener noreferrer">lefttosolve2/open-math-agents</a>
+          (upstream PRs authored by <a href="https://github.com/bigdegenenergy" target="_blank" rel="noopener noreferrer">@bigdegenenergy</a>).
+          Machine verification establishes validity against named formal statements under
+          <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code> only; it does not establish peer review or historical priority.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Four Principles</h2>
+          <span class="section-kicker">Latin: singular / individual reason</span>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <span class="pillar-word">Individual</span>
+            <h3>Small, Sovereign Execution</h3>
+            <p>Focused research without bloated committees. One engineer operating automated discovery, orchestration, and verification pipelines around the clock.</p>
+          </div>
+          <div class="card">
+            <span class="pillar-word">Research</span>
+            <h3>Primary-Source Rigor</h3>
+            <p>Every result links back to an upstream formal statement, a merged pull request, a SHA-256 digest, and explicit axiom receipts.</p>
+          </div>
+          <div class="card">
+            <span class="pillar-word">Frontier</span>
+            <h3>Open Mathematical Structure</h3>
+            <p>From standalone MathOverflow and arXiv lemmas to large collaborative reduction trees on Erd&#337;s Problems #114, #19, and #128.</p>
+          </div>
+          <div class="card">
+            <span class="pillar-word">Intelligence</span>
+            <h3>Model-Agnostic Verification</h3>
+            <p>Frontier reasoning models propose candidate proofs. Only the Lean 4 kernel decides what stands.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Archive Breakdown</h2>
+          <span class="section-kicker">Live from site/data/stats.json</span>
+        </div>
+        <div class="grid-2">
+          <div class="chart-box">
+            <h3>By Problem Family</h3>
+            <p class="chart-sub">Merged formal proofs, disproofs, and prize-tree reductions.</p>
+            <div id="chart-families"></div>
+          </div>
+          <div class="chart-box">
+            <h3>By Model Attribution</h3>
+            <p class="chart-sub">Recorded as declared on merged upstream pull requests.</p>
+            <div id="chart-models"></div>
+          </div>
+        </div>
+        <div class="chart-box" style="margin-top:20px;">
+          <h3>Daily Verified Merges</h3>
+          <p class="chart-sub">Throughput from 2026-12-06 through the latest archive snapshot.</p>
+          <div id="chart-daily"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Selected Research &amp; Public Records</h2>
+          <a class="section-kicker" href="proofs.html">View full index &rarr;</a>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-meta">Erd&#337;s Problem #114</span>
+            <h3>Lemniscate Length Conjecture</h3>
+            <p>Cryptographic commit&ndash;reveal record covering 3,364 closing Wave 8&ndash;19 Lean 4 files (1,267 reductions, 2,097 proofs) plus 441 merged upstream files and 346 merged PRs.</p>
+            <div class="card-foot">
+              <a href="https://github.com/bigdegenenergy/erdos-114-lean" target="_blank" rel="noopener noreferrer">Commitment Repo</a>
+              <a href="https://www.erdosproblems.com/114" target="_blank" rel="noopener noreferrer">Problem #114</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">MathOverflow &middot; Set Theory</span>
+            <h3>MO 405269 — Free Complete Lattice Beyond ZF</h3>
+            <p>Machine-checked formal resolution (negative for NFU and GPK<sub>&infin;</sub><sup>+</sup>) verified in Lean v4.33.1 with standard axioms and BibTeX citation.</p>
+            <div class="card-foot">
+              <a href="https://github.com/bigdegenenergy/solves/tree/main/results/mo-405269" target="_blank" rel="noopener noreferrer">Proof Summary</a>
+              <a href="https://github.com/bigdegenenergy/solves/blob/main/proofs/mo-405269.lean" target="_blank" rel="noopener noreferrer">Lean Source</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">MathOverflow &middot; Geometric Group Theory</span>
+            <h3>MO 386276 — Artin Groups D<sub>n</sub> &amp; Orbifold Mod</h3>
+            <p>Negative resolution to the Birman analogy question, verified against the upstream statement file with full axiom receipt.</p>
+            <div class="card-foot">
+              <a href="https://github.com/bigdegenenergy/solves/tree/main/results/mo-386276" target="_blank" rel="noopener noreferrer">Proof Summary</a>
+              <a href="https://github.com/bigdegenenergy/solves/blob/main/proofs/mo-386276.lean" target="_blank" rel="noopener noreferrer">Lean Source</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">MathOverflow &middot; Topology</span>
+            <h3>MO 358973 — Euler Class Powers in Homeo<sub>+</sub>(S<sup>1</sup>)</h3>
+            <p>Affirmative formal resolution of Q1 with documented proof architecture, verification record, and reproducible Lean 4 script.</p>
+            <div class="card-foot">
+              <a href="https://github.com/bigdegenenergy/solves/tree/main/results/mo-358973" target="_blank" rel="noopener noreferrer">Proof Summary</a>
+              <a href="https://github.com/bigdegenenergy/solves/blob/main/proofs/mo-358973.lean" target="_blank" rel="noopener noreferrer">Lean Source</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">arXiv &middot; Formalized Lemmas</span>
+            <h3>Recent Literature Formalizations</h3>
+            <p>Verified Lean 4 proofs spanning <code>arXiv:2607.06434</code> (AGL<sub>1</sub>(p)/PGL<sub>2</sub>(p) parity), <code>arXiv:2605.07538</code> (Fourier commutator bounds), <code>2501.12055</code>, and <code>2504.09429</code>.</p>
+            <div class="card-foot">
+              <a href="proofs.html?family=arXiv">Browse 176 arXiv Entries</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card-meta">Clean-Room Standalone</span>
+            <h3>Erd&#337;s #466 &amp; #1180 Formalizations</h3>
+            <p>Independent Lean 4 repositories outside the upstream monorepo: <code>jsp-000378-lean</code> (Erd&#337;s #466) and <code>jsp-000985-lean</code> (Erd&#337;s #1180), plus active trees on #19 and #128.</p>
+            <div class="card-foot">
+              <a href="https://github.com/bigdegenenergy/jsp-000378-lean" target="_blank" rel="noopener noreferrer">Erd&#337;s #466</a>
+              <a href="https://github.com/bigdegenenergy/jsp-000985-lean" target="_blank" rel="noopener noreferrer">Erd&#337;s #1180</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Open Datasets &amp; Collaboration</h2>
+          <span class="section-kicker">Compute &amp; Academic Partnerships</span>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Verification Infrastructure as Software</h3>
+            <p>
+              Our core software automates problem triage, statement fidelity checks, multi-model proof drafting,
+              compiler-guided repair loops, and distributed Lean 4 kernel checking across isolated worker slots.
+            </p>
+            <p>
+              We operate as an independent software and research company building open-science verification tools,
+              evaluation harnesses, and machine-checked proof corpora.
+            </p>
+            <div class="card-foot">
+              <a href="engine.html">Read Engine Overview &rarr;</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Partnering on Hard Formalizations</h3>
+            <p>
+              We welcome collaborations with university mathematicians, formal-methods researchers, and compute
+              grant programs focused on open Lean 4 proof datasets, RL verification environments, and automated
+              theorem proving benchmarks.
+            </p>
+            <div class="card-foot">
+              <a href="mailto:research@ratiosingularis.com">research@ratiosingularis.com</a>
+              <a href="https://github.com/bigdegenenergy/solves" target="_blank" rel="noopener noreferrer">Dataset Archive</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Contact &amp; Attribution</h2>
+          <span class="section-kicker">Ratio Singularis</span>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-meta">General</span>
+            <h3>Inquiries</h3>
+            <p><a href="mailto:hello@ratiosingularis.com">hello@ratiosingularis.com</a></p>
+          </div>
+          <div class="card">
+            <span class="card-meta">Research &amp; Grants</span>
+            <h3>Compute &amp; Collaborations</h3>
+            <p><a href="mailto:research@ratiosingularis.com">research@ratiosingularis.com</a></p>
+          </div>
+          <div class="card">
+            <span class="card-meta">Code &amp; Records</span>
+            <h3>Public Repositories</h3>
+            <p>
+              Solver-of-record GitHub: <a href="https://github.com/bigdegenenergy" target="_blank" rel="noopener noreferrer">@bigdegenenergy</a><br>
+              Organization: <a href="https://github.com/ratiosingularis" target="_blank" rel="noopener noreferrer">github.com/ratiosingularis</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div>
+        <strong>Ratio Singularis</strong> &middot; Independent Frontier Research &amp; Formal Verification &middot; Texas, USA.<br>
+        Upstream proof credit remains with the PR author on <code>lefttosolve2/open-math-agents</code>.
+      </div>
+      <div class="foot-links">
+        <a href="index.html">Overview</a>
+        <a href="proofs.html">Proof Index</a>
+        <a href="engine.html">Engine</a>
+        <a href="https://github.com/bigdegenenergy/solves" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

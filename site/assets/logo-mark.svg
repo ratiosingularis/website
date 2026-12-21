@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ratio Singularis">
+  <rect width="64" height="64" fill="#111214" rx="10"/>
+  <!-- Outer subtle frontier arc (single continuous curve representing the boundary) -->
+  <path d="M 14 48 A 24 24 0 0 1 50 18" fill="none" stroke="#F7F5F0" stroke-width="1.5" stroke-opacity="0.28"/>
+  <!-- Formal logic turnstile (⊢) fused with a singular point at the frontier -->
+  <line x1="20" y1="16" x2="20" y2="48" stroke="#F7F5F0" stroke-width="3.2" stroke-linecap="square"/>
+  <line x1="20" y1="32" x2="43" y2="32" stroke="#F7F5F0" stroke-width="3.2" stroke-linecap="square"/>
+  <!-- Singular frontier point -->
+  <circle cx="46" cy="20" r="4.2" fill="#A63A24"/>
+</svg>

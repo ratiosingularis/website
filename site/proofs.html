@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proof Index — Ratio Singularis</title>
+  <meta name="description" content="Searchable index of 3,407 machine-checked Lean 4 proofs, disproofs, and prize-tree reductions.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="canonical" href="https://ratiosingularis.com/proofs.html">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-mark.svg" alt="Ratio Singularis mark">
+        <span class="brand-text">
+          <span class="brand-name">Ratio Singularis</span>
+          <span class="brand-sub">Independent Frontier Research</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a class="active" href="proofs.html">Proof Index</a>
+        <a href="engine.html">Engine</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap">
+        <p class="eyebrow">Public Archive &middot; Lean v4.33.1</p>
+        <h1 style="font-size:clamp(1.9rem,3.6vw,2.6rem);max-width:none;">Verified Proof Index</h1>
+        <p class="lead" style="margin-bottom:24px;">
+          Every entry below links to its upstream merged pull request in
+          <a href="https://github.com/lefttosolve2/open-math-agents" target="_blank" rel="noopener noreferrer">lefttosolve2/open-math-agents</a>.
+          Archive mirror and SHA-256 checksums live in
+          <a href="https://github.com/bigdegenenergy/solves" target="_blank" rel="noopener noreferrer">bigdegenenergy/solves</a>.
+        </p>
+
+        <div class="filters">
+          <input id="filter-q" type="search" placeholder="Search problem ID, title, model, or date (e.g. mo-405269, Erdos114, opus)..." aria-label="Search proofs">
+          <select id="filter-family" aria-label="Filter by family">
+            <option value="">All families</option>
+          </select>
+          <select id="filter-polarity" aria-label="Filter by polarity">
+            <option value="">Proofs &amp; disproofs</option>
+            <option value="p">Proofs only</option>
+            <option value="d">Disproofs only</option>
+          </select>
+          <select id="filter-model" aria-label="Filter by model">
+            <option value="">All models</option>
+          </select>
+        </div>
+
+        <p class="mono" style="font-size:0.8rem;color:var(--muted);margin:0 0 12px;" id="filter-count">Loading archive...</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Problem ID</th>
+                <th>Title</th>
+                <th>Family</th>
+                <th>Type</th>
+                <th>Model</th>
+                <th class="num">Pts</th>
+              </tr>
+            </thead>
+            <tbody id="proof-rows">
+              <tr><td colspan="6">Loading verified entries...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pager">
+          <button id="page-prev" type="button" disabled>&larr; Previous</button>
+          <span id="page-info">Page 1</span>
+          <button id="page-next" type="button" disabled>Next &rarr;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot-grid">
+      <div><strong>Ratio Singularis</strong> &middot; Data generated directly from <code>solves/index.json</code>.</div>
+      <div class="foot-links">
+        <a href="index.html">Overview</a>
+        <a href="engine.html">Engine</a>
+        <a href="https://github.com/bigdegenenergy/solves" target="_blank" rel="noopener noreferrer">GitHub Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
